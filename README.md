@@ -45,7 +45,7 @@ end)(getfenv and getfenv() or _ENV,...)
 
 ## 📖 How It Works
 
-**Three steps. No account needed to try it.**
+**Three steps.**
 
 | Step | Action | Details |
 |------|--------|---------|
