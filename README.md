@@ -179,6 +179,6 @@ Content-Type: application/json
 
 **© 2026 Project NewTop** · Free Lua & LuaU Obfuscator for Roblox
 
-[![Launch App](https://img.shields.io/badge/🔐%20Protect%20Your%20Scripts%20Now-Launch%20App-brightgreen?style=for-the-badge)](https://yourwebsite.com)
+[![Launch App](https://img.shields.io/badge/🔐%20Protect%20Your%20Scripts%20Now-Launch%20App-brightgreen?style=for-the-badge)](https://project.newtop.qzz.io)
 
 </div>
